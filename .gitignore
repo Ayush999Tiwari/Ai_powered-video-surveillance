@@ -1,0 +1,5 @@
+.venv
+video_clips
+detections
+yolov8n.pt
+_pycache_
